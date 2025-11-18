@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Search & Playlist</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>🎵 Music Search + Playlist</h1>
+
+    <!-- Search -->
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search for a song..." />
+      <button onclick="searchMusic()">Search</button>
+    </div>
+
+    <!-- Search Results -->
+    <h2>Search Results</h2>
+    <div class="results" id="results"></div>
+
+    <!-- Playlist -->
+    <h2>Your Playlist</h2>
+    <div class="playlist" id="playlist"></div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
